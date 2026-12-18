@@ -1,0 +1,20 @@
+[
+ {"source":"BBC News","section":"Politika","url":"https://feeds.bbci.co.uk/news/world/rss.xml","max":14},
+ {"source":"The Guardian","section":"Politika","url":"https://www.theguardian.com/world/rss","max":14},
+ {"source":"Al Jazeera","section":"Politika","url":"https://www.aljazeera.com/xml/rss/all.xml","max":14},
+ {"source":"NPR","section":"Politika","url":"https://feeds.npr.org/1004/rss.xml","max":10},
+ {"source":"DW","section":"Politika","url":"https://rss.dw.com/rdf/rss-en-all","max":10},
+ {"source":"NPR","section":"Politika","url":"https://feeds.npr.org/1014/rss.xml","max":8},
+ {"source":"BBC News","section":"Gazdaság","url":"https://feeds.bbci.co.uk/news/business/rss.xml","max":10},
+ {"source":"The Guardian","section":"Gazdaság","url":"https://www.theguardian.com/business/rss","max":10},
+ {"source":"NPR","section":"Gazdaság","url":"https://feeds.npr.org/1017/rss.xml","max":8},
+ {"source":"BBC Sport","section":"Sport","url":"https://feeds.bbci.co.uk/sport/rss.xml","max":10},
+ {"source":"The Guardian","section":"Sport","url":"https://www.theguardian.com/sport/rss","max":10},
+ {"source":"The Guardian","section":"Környezet","url":"https://www.theguardian.com/environment/rss","max":10},
+ {"source":"BBC News","section":"Környezet","url":"https://feeds.bbci.co.uk/news/science_and_environment/rss.xml","max":10},
+ {"source":"NPR","section":"Tudomány","url":"https://feeds.npr.org/1007/rss.xml","max":8},
+ {"source":"The Guardian","section":"Tudomány","url":"https://www.theguardian.com/science/rss","max":8},
+ {"source":"ScienceDaily","section":"Tudomány","url":"https://www.sciencedaily.com/rss/top/science.xml","max":8},
+ {"source":"BBC News","section":"Kultúra","url":"https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml","max":8},
+ {"source":"The Guardian","section":"Kultúra","url":"https://www.theguardian.com/culture/rss","max":8}
+]
